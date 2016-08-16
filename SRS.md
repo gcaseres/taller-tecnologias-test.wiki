@@ -59,8 +59,8 @@
 [Contenido de la sección]
 
 ## Requisitos funcionales
-[Contenido de la sección]
+[Listado de requisitos funcionales]
 
 ## Requisitos no funcionales
-[Contenido de la sección]
+[Listado de requisitos no funcionales]
 
