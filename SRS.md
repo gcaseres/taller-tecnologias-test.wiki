@@ -47,28 +47,14 @@ El documento finalizado no debería contener ninguno de los párrafos de ayuda.
 
 # 3. Requisitos específicos
 
-## 3.1. Requisitos comunes de las interfaces
-
-### 3.1.1. Interfaces de usuario
-> Contenido de la sección
-
-### 3.1.2. Interfaces de hardware
-> Contenido de la sección
-
-### 3.1.3. Interfaces de software
-> Contenido de la sección
-
-### 3.1.4. Interfaces de comunicación
-> Contenido de la sección
-
-## 3.2. Requisitos funcionales
+## 3.1. Requisitos funcionales
 > Esta sección contiene el listado de los requisitos funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQF-``` y un valor numérico incremental.
 
  - **[RQF-001]** - [Descripción del requisito funcional]
  - **[RQF-002]** - [Descripción del requisito funcional]
  - **[RQF-003]** - [Descripción del requisito funcional]
 
-## 3.3. Requisitos no funcionales
+## 3.2. Requisitos no funcionales
 > Esta sección contiene el listado de los requisitos funcionales del proyecto. Cada requisito debe estar codificado con el prefijo ```RQN-``` y un valor numérico incremental.
 
  - **[RQN-001]** - [Descripción del requisito no funcional]
